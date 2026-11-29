@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-11-29T13:29:07.467Z",
+ "bloque_jusqua": "2026-11-30T07:28:56.139Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -270,7 +270,20 @@
   "HarbourMasters/2ship2harkinian": "cache",
   "fjall-rs/fjall": "cache",
   "immichFrame/ImmichFrame": "ok",
-  "Turbo1123/roubao": "cache"
+  "Turbo1123/roubao": "cache",
+  "goolord/alpha-nvim": "ok",
+  "cameroncooke/AXe": "ok",
+  "FoedusProgramme/Gramophone": "ok",
+  "palacms/palacms": "ok",
+  "flyerhq/flutter_chat_ui": "cache",
+  "scosman/CMSaasStarter": "ok",
+  "espressif/esp-claw": "cache",
+  "Katana-Official/SPatch-Update": "cache",
+  "rust-lang/nomicon": "ok",
+  "bmorcelli/Launcher": "cache",
+  "ytsaurus/ytsaurus": "ok",
+  "raphaelmansuy/edgequake": "ok",
+  "Rainbell129/Obsidian-Homepage": "cache"
  },
  "essais": {},
  "journal": [
@@ -297,7 +310,8 @@
   "2026-11-27T00:43 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-27T19:34 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-28T12:02 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-11-29T01:29 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-11-29T01:29 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-11-29T19:28 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
