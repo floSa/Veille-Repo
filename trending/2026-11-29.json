@@ -122,6 +122,7 @@
 "GhostenEditor/Ghosten-Player",
 "InlitX/GymMane",
 "KaringX/clashmi",
+"YuanDevTeam/OneXray",
 "ch6vip/novel-sound",
 "liuchuancong/pure_live_TV",
 "localsend/localsend",
@@ -233,6 +234,7 @@
 "rukamori/ArchiveTune"
 ],
 "lua": [
+"AnkioTomas/moon",
 "FrSkyRC/ETHOS-Feedback-Community",
 "Kong/kong",
 "PathOfBuildingCommunity/PathOfBuilding",
@@ -320,6 +322,7 @@
 "p-e-w/heretic",
 "phone-harness/phone-harness",
 "pytorch/torchtitan",
+"samuelgursky/davinci-resolve-mcp",
 "superdesigndev/treg",
 "vllm-project/vllm-ascend",
 "wshobson/agents",
@@ -421,6 +424,7 @@
 "driceroland/Search",
 "gauthierpiarrette/highball",
 "jaywcjlove/awesome-mac",
+"jipika/WaifuX",
 "jithin-sabu/purge-app",
 "minh-ton/reynard-browser",
 "seemoo-lab/openhaystack",
