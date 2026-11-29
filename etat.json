@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-11-29T00:02:31.405Z",
+ "bloque_jusqua": "2026-11-29T13:29:07.467Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -254,7 +254,23 @@
   "zed-industries/claude-agent-acp": "ok",
   "CrossPaste/crosspaste-desktop": "cache",
   "antares-sql/antares": "cache",
-  "slick/slick": "ok"
+  "slick/slick": "ok",
+  "vercel-labs/vgpu": "ok",
+  "AprilRobotics/apriltag": "cache",
+  "thoughtworks/build-your-own-radar": "ok",
+  "1sdv/TripStar": "ok",
+  "firebase/firebase-android-sdk": "cache",
+  "jlesage/docker-firefox": "ok",
+  "liandu2024/Open-Box": "ok",
+  "DrCatHicks/learning-opportunities": "cache",
+  "codingforentrepreneurs/30-Days-of-Python": "cache",
+  "zealvora/terraform-beginner-to-advanced-resource": "ok",
+  "vercel/workflow": "ok",
+  "vercel/chat": "cache",
+  "HarbourMasters/2ship2harkinian": "cache",
+  "fjall-rs/fjall": "cache",
+  "immichFrame/ImmichFrame": "ok",
+  "Turbo1123/roubao": "cache"
  },
  "essais": {},
  "journal": [
@@ -280,7 +296,8 @@
   "2026-11-26T05:14 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-27T00:43 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-27T19:34 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-11-28T12:02 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-11-28T12:02 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-11-29T01:29 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
