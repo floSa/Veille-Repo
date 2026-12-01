@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-01T14:40:52.800Z",
+ "bloque_jusqua": "2026-12-02T09:37:11.519Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -317,7 +317,17 @@
   "ROCm/FastFlowLM": "cache",
   "AntigmaLabs/ante": "cache",
   "RedPlanetHQ/core": "cache",
-  "kenforthewin/atomic": "ok"
+  "kenforthewin/atomic": "ok",
+  "secure-77/Perlite": "ok",
+  "win4r/AISuperDomain": "ok",
+  "glittercowboy/taches-cc-resources": "ok",
+  "temidaradev/kopuz": "ok",
+  "elastic/elasticsearch-ruby": "cache",
+  "microsoft/DiskANN": "ok",
+  "chocoford/ExcalidrawZ": "ok",
+  "Sync-in/server": "cache",
+  "feathr-ai/feathr": "ok",
+  "Makisuo/maple": "ok"
  },
  "essais": {},
  "journal": [
@@ -347,7 +357,8 @@
   "2026-11-29T01:29 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-29T19:28 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-30T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-01T02:40 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-01T02:40 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-01T21:37 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
