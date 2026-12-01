@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-11-30T23:56:24.154Z",
+ "bloque_jusqua": "2026-12-01T14:40:52.800Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -303,7 +303,21 @@
   "handy-computer/transcribe.cpp": "ok",
   "HarbourMasters/Starship": "cache",
   "andrewjfreyer/monitor": "cache",
-  "google-github-actions/run-gemini-cli": "ok"
+  "google-github-actions/run-gemini-cli": "ok",
+  "liguobao/ds-harness-remote": "ok",
+  "feigeCode/navop": "ok",
+  "googleapis/google-cloud-java": "ok",
+  "zhimaAi/chatwiki": "ok",
+  "LinwoodDev/Butterfly": "cache",
+  "grafana/docker-otel-lgtm": "ok",
+  "miantiao-me/BroadcastChannel": "ok",
+  "rubycdp/ferrum": "ok",
+  "SirDiabo/N64RecompLauncher": "cache",
+  "DynamoDS/Dynamo": "cache",
+  "ROCm/FastFlowLM": "cache",
+  "AntigmaLabs/ante": "cache",
+  "RedPlanetHQ/core": "cache",
+  "kenforthewin/atomic": "ok"
  },
  "essais": {},
  "journal": [
@@ -332,7 +346,8 @@
   "2026-11-28T12:02 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-29T01:29 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-29T19:28 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-11-30T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-11-30T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-01T02:40 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
