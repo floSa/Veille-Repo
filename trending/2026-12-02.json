@@ -65,6 +65,7 @@
 "SubtitleEdit/subtitleedit",
 "bitwarden/server",
 "builtbybel/FluentCleaner",
+"dlsandy/Transub-Player",
 "greenshot/greenshot",
 "iOfficeAI/OfficeCLI",
 "itsfatduck/optimizerDuck",
@@ -124,6 +125,7 @@
 "GhostenEditor/Ghosten-Player",
 "InlitX/GymMane",
 "KaringX/clashmi",
+"Xanerix/guoapp",
 "YuanDevTeam/OneXray",
 "ch6vip/novel-sound",
 "liuchuancong/pure_live_TV",
@@ -221,6 +223,7 @@
 "Akshayykadam/PixelBoard",
 "EchoMusicApp/Echo-Music",
 "JunkFood02/Seal",
+"LUC4N3X/Levyra-deepsound",
 "N3urda/hongguoTV",
 "SukiSU-Nova/SukiSU-Nova",
 "bannedbook/fanqiang",
@@ -358,6 +361,7 @@
 "puma/puma",
 "ruby/ruby",
 "ruby/rubygems",
+"rubysec/ruby-advisory-db",
 "zammad/zammad"
 ],
 "rust": [
