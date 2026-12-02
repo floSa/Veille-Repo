@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-02T09:37:11.519Z",
+ "bloque_jusqua": "2026-12-03T05:39:20.482Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -327,7 +327,24 @@
   "chocoford/ExcalidrawZ": "ok",
   "Sync-in/server": "cache",
   "feathr-ai/feathr": "ok",
-  "Makisuo/maple": "ok"
+  "Makisuo/maple": "ok",
+  "simonw/tools": "ok",
+  "tansu-io/tansu": "ok",
+  "EpicGames/unreal-engine-skills-for-claude-code-plugin": "cache",
+  "qwdwqfwq/topconf-paper-figure-gallery": "ok",
+  "getsentry/sentry-php": "cache",
+  "ballred/obsidian-claude-pkm": "cache",
+  "OlaProeis/Ferrite": "cache",
+  "bryanroscoe/shield_optimizer": "cache",
+  "github/pages-gem": "ok",
+  "konstruktoid/hardening": "ok",
+  "rRemix/APlayer": "ok",
+  "geekau/mediastack": "cache",
+  "phodal/routa": "ok",
+  "Greedeks/GTweak": "cache",
+  "tickernelz/opencode-mem": "ok",
+  "MiczFlor/RPi-Jukebox-RFID": "cache",
+  "avo-hq/avo": "cache"
  },
  "essais": {},
  "journal": [
@@ -358,7 +375,8 @@
   "2026-11-29T19:28 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-30T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-01T02:40 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-01T21:37 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-01T21:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-02T17:39 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
