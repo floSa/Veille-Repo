@@ -1,0 +1,1 @@
+{"depot": "assimon/dujiaoka", "mermaid": "flowchart TD\n  rd[\"README.md\"]", "explication": "Seul README.md reste, avec un avis d'arrêt des mises à jour au profit de Dujiao-Next. Le code n'est pas dans l'arborescence, donc aucun schéma réel n'est possible.", "genere_le": "2026-12-02", "source": "Claude, d'après l'arbre du dépôt et le README"}
