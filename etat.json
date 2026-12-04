@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-04T07:44:24.960Z",
+ "bloque_jusqua": "2026-12-04T22:24:15.957Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -361,7 +361,19 @@
   "jo-duchan/tapflow": "ok",
   "ViktorUJ/cks": "ok",
   "open-saas-directory/awesome-native-macosx-apps": "ok",
-  "Snowflake-Labs/pg_lake": "cache"
+  "Snowflake-Labs/pg_lake": "cache",
+  "nobodywho-ooo/nobodywho": "ok",
+  "aws/aws-lambda-dotnet": "cache",
+  "shrimbly/node-banana": "ok",
+  "PKM-er/Blue-Topaz_Obsidian-css": "cache",
+  "mikeizbicki/HLearn": "ok",
+  "EtienneLescot/n8n-as-code": "cache",
+  "semaphoreio/semaphore": "ok",
+  "unitreerobotics/unitree_ros": "ok",
+  "WongSaang/chatgpt-ui": "cache",
+  "vanloctech/youwee": "ok",
+  "xLLM-AI/xllm": "ok",
+  "mcpjungle/MCPJungle": "ok"
  },
  "essais": {},
  "journal": [
@@ -394,7 +406,8 @@
   "2026-12-01T02:40 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-01T21:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-02T17:39 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-03T19:44 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-03T19:44 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-04T10:24 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
