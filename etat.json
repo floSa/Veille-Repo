@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-05T13:57:57.636Z",
+ "bloque_jusqua": "2026-12-06T07:26:55.060Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -392,7 +392,22 @@
   "lgazo/drawio-mcp-server": "ok",
   "locationtech/geomesa": "cache",
   "bivlked/amneziawg-installer": "cache",
-  "modelcontextprotocol/kotlin-sdk": "cache"
+  "modelcontextprotocol/kotlin-sdk": "cache",
+  "objectionary/eo": "ok",
+  "imputnet/helium-windows": "ok",
+  "softwaremill/tapir": "ok",
+  "netcccyun/dnsmgr": "ok",
+  "l0ng-ai/tty7": "ok",
+  "oldmoe/litestack": "ok",
+  "ZhFahim/anchor": "cache",
+  "database64128/youtube-dl-wpf": "cache",
+  "autobrr/netronome": "cache",
+  "minghinmatthewlam/pi-gui": "ok",
+  "Replica0110/Lyrico": "cache",
+  "WeebLabs/DSPi": "cache",
+  "raroque/boop-agent": "ok",
+  "erikjuhani/basalt": "cache",
+  "HalFrgrd/flyline": "cache"
  },
  "essais": {},
  "journal": [
@@ -427,7 +442,8 @@
   "2026-12-02T17:39 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-03T19:44 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-04T10:24 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-05T01:57 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-05T01:57 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-05T19:26 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
