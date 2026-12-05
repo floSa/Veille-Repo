@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-04T22:24:15.957Z",
+ "bloque_jusqua": "2026-12-05T13:57:57.636Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -373,7 +373,26 @@
   "WongSaang/chatgpt-ui": "cache",
   "vanloctech/youwee": "ok",
   "xLLM-AI/xllm": "ok",
-  "mcpjungle/MCPJungle": "ok"
+  "mcpjungle/MCPJungle": "ok",
+  "sbt/sbt-native-packager": "ok",
+  "amicalhq/amical": "cache",
+  "sbondCo/Watcharr": "ok",
+  "dyoshikawa/rulesync": "cache",
+  "cyberpapiii/chipotlai-max": "cache",
+  "actionbook/rust-skills": "cache",
+  "rohitg00/skillkit": "ok",
+  "PHPCSStandards/PHP_CodeSniffer": "cache",
+  "HaD0Yun/CozyClay": "cache",
+  "devcontainers/features": "cache",
+  "zackb/tether": "ok",
+  "jax-ml/scaling-book": "ok",
+  "golemcloud/golem": "ok",
+  "softwaremill/sttp": "ok",
+  "colonelpanichacks/flock-you": "cache",
+  "lgazo/drawio-mcp-server": "ok",
+  "locationtech/geomesa": "cache",
+  "bivlked/amneziawg-installer": "cache",
+  "modelcontextprotocol/kotlin-sdk": "cache"
  },
  "essais": {},
  "journal": [
@@ -407,7 +426,8 @@
   "2026-12-01T21:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-02T17:39 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-03T19:44 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-04T10:24 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-04T10:24 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-05T01:57 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
