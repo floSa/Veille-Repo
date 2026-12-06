@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-06T07:26:55.060Z",
+ "bloque_jusqua": "2026-12-06T22:37:26.688Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -407,7 +407,25 @@
   "WeebLabs/DSPi": "cache",
   "raroque/boop-agent": "ok",
   "erikjuhani/basalt": "cache",
-  "HalFrgrd/flyline": "cache"
+  "HalFrgrd/flyline": "cache",
+  "shanliuling/dsh-image-gen": "ok",
+  "mlc-ai/modern-gpu-programming-for-mlsys": "ok",
+  "giuseppe99barchetta/SuggestArr": "ok",
+  "ustclug/Linux101-docs": "ok",
+  "ChatPRD/lennys-podcast-transcripts": "cache",
+  "techniq/layerchart": "ok",
+  "JackEblan/Geto": "cache",
+  "T31n/Geto": "cache",
+  "Beaver-Notes/Beaver-Notes": "cache",
+  "GoogleCloudPlatform/kubernetes-engine-samples": "cache",
+  "cfrs2005/claude-init": "cache",
+  "piyushsachdeva/AzureDevOps-Zero-to-Hero": "ok",
+  "micromatch/picomatch": "ok",
+  "Facepunch/garrysmod": "cache",
+  "ChaoMixian/vFlow": "cache",
+  "alpinelinux/docker-alpine": "ok",
+  "JoosepAlviste/nvim-ts-context-commentstring": "cache",
+  "CtrlSpice/otel-desktop-viewer": "cache"
  },
  "essais": {},
  "journal": [
@@ -443,7 +461,8 @@
   "2026-12-03T19:44 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-04T10:24 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-05T01:57 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-05T19:26 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-05T19:26 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-06T10:37 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
