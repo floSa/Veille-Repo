@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-06T22:37:26.688Z",
+ "bloque_jusqua": "2026-12-07T13:58:37.124Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -425,7 +425,21 @@
   "ChaoMixian/vFlow": "cache",
   "alpinelinux/docker-alpine": "ok",
   "JoosepAlviste/nvim-ts-context-commentstring": "cache",
-  "CtrlSpice/otel-desktop-viewer": "cache"
+  "CtrlSpice/otel-desktop-viewer": "cache",
+  "gnzsnz/ib-gateway-docker": "ok",
+  "elixir-explorer/explorer": "cache",
+  "OpenSpace/OpenSpace": "cache",
+  "tembo/voxl": "ok",
+  "suqi8/OShin": "ok",
+  "ImAiiR/QobuzDownloaderX": "cache",
+  "kharmanskyi/open-steps": "ok",
+  "Jenqyang/Awesome-AI-Agents": "cache",
+  "postfixadmin/postfixadmin": "ok",
+  "mbillow/localthings": "ok",
+  "Shopify/roast": "cache",
+  "PortSwigger/mcp-server": "ok",
+  "mudkipme/MoeMemosAndroid": "ok",
+  "NomaDamas/slides-grab": "cache"
  },
  "essais": {},
  "journal": [
@@ -462,7 +476,8 @@
   "2026-12-04T10:24 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-05T01:57 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-05T19:26 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-06T10:37 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-06T10:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-07T01:58 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
