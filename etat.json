@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-08T14:21:57.583Z",
+ "bloque_jusqua": "2026-12-09T12:53:31.597Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -454,7 +454,26 @@
   "wlzh/dji-4g-vohive-mac": "ok",
   "matevip/mateclaw": "ok",
   "twosigma/flint": "ok",
-  "yfedoseev/pdf_oxide": "ok"
+  "yfedoseev/pdf_oxide": "ok",
+  "hexpm/hexpm": "ok",
+  "eshaham/israeli-bank-scrapers": "cache",
+  "vm0-ai/vm0": "ok",
+  "easystats/performance": "cache",
+  "ClickHouse/ClickBench": "cache",
+  "hoangsonww/Claude-Code-Agent-Monitor": "ok",
+  "AckslD/nvim-neoclip.lua": "cache",
+  "superdoc-dev/superdoc": "ok",
+  "elixir-crawly/crawly": "cache",
+  "Haleclipse/Claudix": "cache",
+  "Kotlin/kotlin-agent-skills": "cache",
+  "Sollimann/bonsai": "cache",
+  "FaFre/WebLibre": "cache",
+  "ElyPrismLauncher/Launcher": "cache",
+  "toniebox-reverse-engineering/teddycloud": "ok",
+  "openSUSE/open-build-service": "ok",
+  "broadinstitute/cromwell": "cache",
+  "zhnnky329/MathModeling-skills": "ok",
+  "harehare/mq": "ok"
  },
  "essais": {},
  "journal": [
@@ -493,7 +512,8 @@
   "2026-12-05T19:26 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-06T10:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-07T01:58 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-08T02:21 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-08T02:21 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-09T00:53 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
