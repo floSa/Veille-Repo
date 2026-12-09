@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-09T12:53:31.597Z",
+ "bloque_jusqua": "2026-12-10T00:59:48.589Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -473,7 +473,22 @@
   "openSUSE/open-build-service": "ok",
   "broadinstitute/cromwell": "cache",
   "zhnnky329/MathModeling-skills": "ok",
-  "harehare/mq": "ok"
+  "harehare/mq": "ok",
+  "rails/mission_control-jobs": "ok",
+  "FoggedLens/deflock": "ok",
+  "bytechefhq/bytechef": "cache",
+  "kittors/CliRelay": "ok",
+  "Helldez/BigMoeOnEdge": "cache",
+  "supabase/supabase-flutter": "ok",
+  "alphagov/whitehall": "cache",
+  "datadog-labs/pup": "cache",
+  "DataDog/pup": "cache",
+  "pandorafuture/wx-cli": "ok",
+  "meel-hd/lofi-engine": "ok",
+  "stepfun-ai/Step-Code": "ok",
+  "ChiR24/Unreal_mcp": "cache",
+  "LemmyNet/lemmy-ui": "cache",
+  "rjust/defects4j": "ok"
  },
  "essais": {},
  "journal": [
@@ -513,7 +528,8 @@
   "2026-12-06T10:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-07T01:58 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-08T02:21 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-09T00:53 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-09T00:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-09T12:59 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
