@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-10T00:59:48.589Z",
+ "bloque_jusqua": "2026-12-10T16:22:30.349Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -488,7 +488,19 @@
   "stepfun-ai/Step-Code": "ok",
   "ChiR24/Unreal_mcp": "cache",
   "LemmyNet/lemmy-ui": "cache",
-  "rjust/defects4j": "ok"
+  "rjust/defects4j": "ok",
+  "reconmap/reconmap": "ok",
+  "ericbuess/claude-code-docs": "cache",
+  "RizRiyz/luvus": "cache",
+  "ki-editor/ki-editor": "ok",
+  "getsentry/sentry-ruby": "ok",
+  "tradingeconomics/tradingeconomics": "ok",
+  "davideast/stitch-mcp": "cache",
+  "h2oai/sparkling-water": "ok",
+  "jqssun/android-airplay-server": "ok",
+  "OleksandrChekhovskyi/hax": "cache",
+  "persiyanov/herdr-reviewr": "ok",
+  "Linsxyx/KugouMusic.NET": "ok"
  },
  "essais": {},
  "journal": [
@@ -529,7 +541,8 @@
   "2026-12-07T01:58 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-08T02:21 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-09T00:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-09T12:59 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-09T12:59 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-10T04:22 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
