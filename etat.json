@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-10T16:22:30.349Z",
+ "bloque_jusqua": "2026-12-11T07:58:39.228Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -500,7 +500,21 @@
   "jqssun/android-airplay-server": "ok",
   "OleksandrChekhovskyi/hax": "cache",
   "persiyanov/herdr-reviewr": "ok",
-  "Linsxyx/KugouMusic.NET": "ok"
+  "Linsxyx/KugouMusic.NET": "ok",
+  "sparklyr/sparklyr": "ok",
+  "HaschekSolutions/opentrashmail": "cache",
+  "FossifyOrg/Music-Player": "cache",
+  "livekit-examples/agent-starter-react": "ok",
+  "luongnv89/asm": "ok",
+  "apache/incubator-livy": "cache",
+  "apache/livy": "cache",
+  "ad-si/Woxi": "ok",
+  "sscarduzio/elasticsearch-readonlyrest-plugin": "ok",
+  "getsentry/toolkit": "ok",
+  "basharovV/musicat": "cache",
+  "modelcontextprotocol/ruby-sdk": "ok",
+  "marckohlbrugge/sessy": "ok",
+  "eylenburg/linoffice": "cache"
  },
  "essais": {},
  "journal": [
@@ -542,7 +556,8 @@
   "2026-12-08T02:21 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-09T00:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-09T12:59 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-10T04:22 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-10T04:22 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-10T19:58 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
