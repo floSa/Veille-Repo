@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-11T07:58:39.228Z",
+ "bloque_jusqua": "2026-12-11T22:27:34.987Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -514,7 +514,22 @@
   "basharovV/musicat": "cache",
   "modelcontextprotocol/ruby-sdk": "ok",
   "marckohlbrugge/sessy": "ok",
-  "eylenburg/linoffice": "cache"
+  "eylenburg/linoffice": "cache",
+  "lkimuk/ReArk": "ok",
+  "investbrainapp/investbrain": "ok",
+  "awaseem/foqos": "cache",
+  "BansheeTech/HomeDockOS": "cache",
+  "YizhengWw/HachimoDock": "cache",
+  "hyvor/relay": "ok",
+  "yarin-zhang/AI-Gist": "ok",
+  "superiorlu/AITreasureBox": "ok",
+  "Jakedismo/codegraph-rust": "cache",
+  "microsoft/mcp-gateway": "cache",
+  "shubham0204/SmolChat-Android": "ok",
+  "conversun/fnos-apps": "cache",
+  "gotempsh/temps": "ok",
+  "lsp-plugins/lsp-plugins": "ok",
+  "V1ck3s/octo-fiesta": "cache"
  },
  "essais": {},
  "journal": [
@@ -557,7 +572,8 @@
   "2026-12-09T00:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-09T12:59 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-10T04:22 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-10T19:58 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-10T19:58 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-11T10:27 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
