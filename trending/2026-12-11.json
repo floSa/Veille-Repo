@@ -77,6 +77,7 @@
 ],
 "c++": [
 "Atmosphere-NX/Atmosphere",
+"LingCore/WinShun",
 "ceph/ceph",
 "duckdb/duckdb",
 "google/googletest",
@@ -401,6 +402,7 @@
 "Mak5er/AirCard",
 "coteditor/CotEditor",
 "nikitabobko/AeroSpace",
+"onehumanbeing/esp32-iphone-agent",
 "uzairansaruzi/hermex",
 "xtool-org/xtool"
 ],
