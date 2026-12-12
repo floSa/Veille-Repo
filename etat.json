@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-12T16:23:39.869Z",
+ "bloque_jusqua": "2026-12-13T07:56:11.919Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -548,7 +548,27 @@
   "Copilot-Language/copilot": "cache",
   "LalitMaganti/syntaqlite": "cache",
   "SlickAmogus/silent-hill-decomp": "cache",
-  "google-pytorch/torch_tpu": "ok"
+  "google-pytorch/torch_tpu": "ok",
+  "pinterest/elixometer": "ok",
+  "sjjian/openhare": "ok",
+  "sheikhhaziq/gyawun_music": "ok",
+  "CrispStrobe/CrispASR": "cache",
+  "Azure/azure-cosmos-dotnet-v3": "cache",
+  "avdept/JellyBoxPlayer": "cache",
+  "gemini-cli-extensions/security": "cache",
+  "calfonso/rusternetes": "cache",
+  "eunomia-bpf/agentsight": "cache",
+  "getsentry/sentry-dotnet": "cache",
+  "junjiem/dify-plugin-repackaging": "ok",
+  "duhow/xiaoai-patch": "cache",
+  "Zhou-Shilin/Aether": "cache",
+  "L1AD/claude-task-viewer": "cache",
+  "HuskerMinion/techo5": "ok",
+  "libsdl-org/SDL_mixer": "ok",
+  "citusdata/activerecord-multi-tenant": "ok",
+  "akitaonrails/ai-usagebar": "cache",
+  "togatoga/karukan": "ok",
+  "crivion/laranode": "cache"
  },
  "essais": {},
  "journal": [
@@ -593,7 +613,8 @@
   "2026-12-10T04:22 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-10T19:58 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-11T10:27 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-12T04:23 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-12T04:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-12T19:56 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
