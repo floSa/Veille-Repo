@@ -359,6 +359,7 @@
 "zammad/zammad"
 ],
 "rust": [
+"Ray-lea/Argus",
 "harry0703/MangoDisk",
 "horizon-rust/horizon",
 "jub0t/Concat",
@@ -397,6 +398,7 @@
 "mattpocock/skills",
 "obra/superpowers",
 "oracle/skills",
+"papers-we-love/papers-we-love",
 "super-linter/super-linter",
 "termux/termux-packages",
 "yetone/magpie-releases"
