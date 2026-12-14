@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-13T20:47:26.004Z",
+ "bloque_jusqua": "2026-12-14T13:09:48.537Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -579,7 +579,29 @@
   "github/github-ds": "ok",
   "higgsfield-ai/cli": "ok",
   "raine/claude-code-proxy": "ok",
-  "CopterExpress/clover": "cache"
+  "CopterExpress/clover": "cache",
+  "mhattingpete/claude-skills-marketplace": "ok",
+  "CodeZeno/Claude-Code-Usage-Monitor": "cache",
+  "mroboff/omarchy-on-cachyos": "cache",
+  "Musheer360/SwiftSlate": "ok",
+  "SonarSource/sonarqube-mcp-server": "cache",
+  "spring-ai-community/spring-ai-agent-utils": "ok",
+  "ShayanAbbas1/dbdelve": "cache",
+  "foreveryh/claude-code-switch": "cache",
+  "wvlet/airframe": "ok",
+  "meleantonio/awesome-econ-ai-stuff": "ok",
+  "google/sec-gemini": "ok",
+  "alibaba/anolisa": "cache",
+  "NixOS/rfcs": "cache",
+  "metadist/synaplan": "ok",
+  "elixir-ecto/ecto_sql": "cache",
+  "Zoeille/picsou-finance": "cache",
+  "JanssenProject/jans": "cache",
+  "tensorflow/flutter-tflite": "ok",
+  "DenisovAV/flutter_gemma": "cache",
+  "caxlsx/caxlsx": "cache",
+  "gemini-cli-extensions/workspace": "cache",
+  "csyangwen/dsh-memory-evolve": "cache"
  },
  "essais": {},
  "journal": [
@@ -626,7 +648,8 @@
   "2026-12-11T10:27 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-12T04:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-12T19:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-13T08:47 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-13T08:47 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-14T01:09 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
