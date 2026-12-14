@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-14T13:09:48.537Z",
+ "bloque_jusqua": "2026-12-15T03:53:28.815Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -601,7 +601,23 @@
   "DenisovAV/flutter_gemma": "cache",
   "caxlsx/caxlsx": "cache",
   "gemini-cli-extensions/workspace": "cache",
-  "csyangwen/dsh-memory-evolve": "cache"
+  "csyangwen/dsh-memory-evolve": "cache",
+  "jonasbark/swiftcontrol": "ok",
+  "nirholas/XActions": "ok",
+  "kdsz001/OpenWiki": "ok",
+  "antiboredom/ffmpeg-explorer": "cache",
+  "apache/arrow-adbc": "ok",
+  "gglucass/headroom-desktop": "cache",
+  "aws-samples/eks-workshop-v2": "cache",
+  "basecamp/activerecord-tenanted": "cache",
+  "tidyverse/ellmer": "ok",
+  "NightMean/OlliteRT": "ok",
+  "open-telemetry/opentelemetry-ruby": "ok",
+  "Dynamoid/dynamoid": "cache",
+  "AfalpHy/sylvakru": "cache",
+  "lightonai/next-plaid": "ok",
+  "cilium/cilium-cli": "cache",
+  "databricks/spark-redshift": "cache"
  },
  "essais": {},
  "journal": [
@@ -649,7 +665,8 @@
   "2026-12-12T04:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-12T19:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-13T08:47 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-14T01:09 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-14T01:09 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-14T15:53 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
