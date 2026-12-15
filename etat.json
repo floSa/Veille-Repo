@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-15T03:53:28.815Z",
+ "bloque_jusqua": "2026-12-16T00:53:20.644Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -617,7 +617,19 @@
   "AfalpHy/sylvakru": "cache",
   "lightonai/next-plaid": "ok",
   "cilium/cilium-cli": "cache",
-  "databricks/spark-redshift": "cache"
+  "databricks/spark-redshift": "cache",
+  "pugarte7/spanish-top-tech-companies": "ok",
+  "sumruler/obsidian-theme-phycat": "ok",
+  "mardous/BoomingMusic": "ok",
+  "sachinsenal0x64/hifi": "ok",
+  "Muvon/octomind": "cache",
+  "percona/pg_stat_monitor": "ok",
+  "intel/llm-scaler": "ok",
+  "basecamp/writebook": "cache",
+  "kaishi00/hermes-conduit": "ok",
+  "WardPearce/paaster": "cache",
+  "karatektus/pl_mail": "ok",
+  "PacktPublishing/Django-5-By-Example": "cache"
  },
  "essais": {},
  "journal": [
@@ -666,7 +678,8 @@
   "2026-12-12T19:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-13T08:47 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-14T01:09 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-14T15:53 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-14T15:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-15T12:53 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
