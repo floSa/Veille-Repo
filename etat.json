@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-16T00:53:20.644Z",
+ "bloque_jusqua": "2026-12-16T18:42:29.831Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -629,7 +629,23 @@
   "kaishi00/hermes-conduit": "ok",
   "WardPearce/paaster": "cache",
   "karatektus/pl_mail": "ok",
-  "PacktPublishing/Django-5-By-Example": "cache"
+  "PacktPublishing/Django-5-By-Example": "cache",
+  "rusty4444/ares": "ok",
+  "rhubarbgroup/redis-cache": "ok",
+  "dart-lang/skills": "cache",
+  "bnb-chain/bnb-chain.github.io": "cache",
+  "me2resh/apexyard": "ok",
+  "SveltePress/sveltepress": "cache",
+  "askimo-ai/askimo": "cache",
+  "JRickey/BattleShip": "cache",
+  "ModinMobileSTS/Sts2MobileLauncher": "cache",
+  "techartdev/OpenClawHomeAssistant": "ok",
+  "johnson7788/TrainPPTAgent": "ok",
+  "cynkra/dm": "cache",
+  "rubys/roundhouse": "ok",
+  "surge-synthesizer/OB-Xf": "ok",
+  "Tencent/LoopForge": "cache",
+  "orwa-mahmoud/nightshift": "ok"
  },
  "essais": {},
  "journal": [
@@ -679,7 +695,8 @@
   "2026-12-13T08:47 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-14T01:09 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-14T15:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-15T12:53 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-15T12:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-16T06:42 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
