@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-16T18:42:29.831Z",
+ "bloque_jusqua": "2026-12-17T12:26:25.714Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -645,9 +645,27 @@
   "rubys/roundhouse": "ok",
   "surge-synthesizer/OB-Xf": "ok",
   "Tencent/LoopForge": "cache",
-  "orwa-mahmoud/nightshift": "ok"
+  "orwa-mahmoud/nightshift": "ok",
+  "pjasicek/OpenClaw": "ok",
+  "ScalableCapital/scalable-cli": "cache",
+  "tidyverse/dbplyr": "ok",
+  "dijia1124/PlusPlusBattery": "cache",
+  "UwUDev/ygege": "cache",
+  "AprDeci/bili-music": "cache",
+  "leancodepl/marionette_mcp": "ok",
+  "google-gemini/gemini-api-cli": "cache",
+  "xiaobaimc/myune_music": "ok",
+  "microsoft/win-dev-skills": "ok",
+  "elixir-nx/scholar": "cache",
+  "MoFeng2223/BrimDeck": "cache",
+  "google-ai-edge/litert-samples": "ok",
+  "jeandle/jeandle-jdk": "ok",
+  "jacobaraujo7/remote_pi": "ok",
+  "codewec/dashlit": "cache"
  },
- "essais": {},
+ "essais": {
+  "proliferate-ai/proliferate": 1
+ },
  "journal": [
   "2026-11-18T22:51 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-19T07:38 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 2022",
@@ -696,7 +714,9 @@
   "2026-12-14T01:09 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-14T15:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-15T12:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-16T06:42 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-16T06:42 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-17T00:24 proliferate-ai/proliferate : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-17T00:26 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
