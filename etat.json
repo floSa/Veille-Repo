@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-17T12:26:25.714Z",
+ "bloque_jusqua": "2026-12-18T01:34:25.746Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -661,10 +661,24 @@
   "google-ai-edge/litert-samples": "ok",
   "jeandle/jeandle-jdk": "ok",
   "jacobaraujo7/remote_pi": "ok",
-  "codewec/dashlit": "cache"
+  "codewec/dashlit": "cache",
+  "metacpan/metacpan-web": "ok",
+  "microsoft/Power-CAT-Copilot-Studio-Kit": "ok",
+  "facebook/rebalancer": "cache",
+  "atiladefreitas/dooing": "cache",
+  "s1n7ax/nvim-window-picker": "ok",
+  "stripe/rainier": "ok",
+  "LNH-team/pico-launcher": "cache",
+  "epgsql/epgsql": "cache",
+  "truenas/truenas-proxmox-plugin": "ok",
+  "cloudposse/terraform-aws-tfstate-backend": "cache",
+  "stan-dev/bayesplot": "ok",
+  "spotify/sourcekit-bazel-bsp": "ok",
+  "notFaad/coom-dl": "ok",
+  "Ngxba/claude-code-cli-ui": "cache"
  },
  "essais": {
-  "proliferate-ai/proliferate": 1
+  "proliferate-ai/proliferate": 2
  },
  "journal": [
   "2026-11-18T22:51 BLOQUÉ (quota atteint) — prochain essai après 60 min",
@@ -716,7 +730,9 @@
   "2026-12-15T12:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-16T06:42 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-17T00:24 proliferate-ai/proliferate : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
-  "2026-12-17T00:26 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-17T00:26 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-17T13:32 proliferate-ai/proliferate : timeout (essai 2) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-17T13:34 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
