@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-18T14:37:05.031Z",
+ "bloque_jusqua": "2026-12-19T04:25:14.459Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -691,7 +691,23 @@
   "qianye60/XianTu": "ok",
   "xcat2/xcat-core": "ok",
   "Valour-Software/Valour": "cache",
-  "tidyverse/duckplyr": "ok"
+  "tidyverse/duckplyr": "ok",
+  "mcneel/RhinoAI": "ok",
+  "Facepunch/sandbox": "cache",
+  "Pedro-Revez-Silva/shelfarr": "cache",
+  "marciok/gust": "ok",
+  "humania-org/humanize": "ok",
+  "receptron/mulmoclaude": "cache",
+  "ropensci/rix": "ok",
+  "rubyforgood/casa": "ok",
+  "miragecoa/AI-Cubby": "ok",
+  "ArmchairDevelopers/Kyber": "cache",
+  "nuxt-ui-templates/chat": "ok",
+  "Netflix/osstracker": "cache",
+  "ZoranPandovski/awesome-testing-tools": "cache",
+  "os-autoinst/openQA": "cache",
+  "anthropics/anthropic-sdk-ruby": "cache",
+  "jieapi/AiCode": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
@@ -750,7 +766,8 @@
   "2026-12-17T13:32 proliferate-ai/proliferate : timeout (essai 2) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2026-12-17T13:34 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-18T02:33 proliferate-ai/proliferate : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
-  "2026-12-18T02:37 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-18T02:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-18T16:25 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
