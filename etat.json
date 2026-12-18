@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-18T01:34:25.746Z",
+ "bloque_jusqua": "2026-12-18T14:37:05.031Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -675,10 +675,26 @@
   "stan-dev/bayesplot": "ok",
   "spotify/sourcekit-bazel-bsp": "ok",
   "notFaad/coom-dl": "ok",
-  "Ngxba/claude-code-cli-ui": "cache"
+  "Ngxba/claude-code-cli-ui": "cache",
+  "tile-ai/tilelang-ascend": "ok",
+  "timescale/pg_vectorsearch": "ok",
+  "Codename-11/hermes-relay": "cache",
+  "winston/google_visualr": "ok",
+  "ageerle/ruoyi-web": "cache",
+  "Hy4ri/hermes-mobile": "cache",
+  "Nereziel/cs2-WeaponPaints": "cache",
+  "portainer/templates": "ok",
+  "change-metrics/monocle": "cache",
+  "terraform-google-modules/terraform-docs-samples": "ok",
+  "beastx-ro/first2apply": "cache",
+  "aws-ia/terraform-aws-eks-blueprints-addons": "cache",
+  "qianye60/XianTu": "ok",
+  "xcat2/xcat-core": "ok",
+  "Valour-Software/Valour": "cache",
+  "tidyverse/duckplyr": "ok"
  },
  "essais": {
-  "proliferate-ai/proliferate": 2
+  "proliferate-ai/proliferate": 3
  },
  "journal": [
   "2026-11-18T22:51 BLOQUÉ (quota atteint) — prochain essai après 60 min",
@@ -732,7 +748,9 @@
   "2026-12-17T00:24 proliferate-ai/proliferate : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2026-12-17T00:26 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-17T13:32 proliferate-ai/proliferate : timeout (essai 2) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
-  "2026-12-17T13:34 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-17T13:34 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-18T02:33 proliferate-ai/proliferate : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-18T02:37 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
