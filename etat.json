@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-19T04:25:14.459Z",
+ "bloque_jusqua": "2026-12-19T18:32:17.983Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -707,7 +707,21 @@
   "ZoranPandovski/awesome-testing-tools": "cache",
   "os-autoinst/openQA": "cache",
   "anthropics/anthropic-sdk-ruby": "cache",
-  "jieapi/AiCode": "ok"
+  "jieapi/AiCode": "ok",
+  "JakeATX/llamAmpere": "ok",
+  "chirpstack/chirpstack-docker": "cache",
+  "mockito/mockito-scala": "ok",
+  "oaustegard/claude-skills": "ok",
+  "LittleBitUA/DownpourRecomp": "cache",
+  "zouwei/moraya": "ok",
+  "tvollstaedt/exodium": "ok",
+  "h2oai/db-benchmark": "ok",
+  "Artzainnn/ClaudeUsageBar": "cache",
+  "SmartThingsCommunity/SmartThingsEdgeDrivers": "cache",
+  "creativetimofficial/black-dashboard": "cache",
+  "databricks/terraform-databricks-examples": "cache",
+  "kousen/claude-code-training": "ok",
+  "vllm-project/agentic-api": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
@@ -767,7 +781,8 @@
   "2026-12-17T13:34 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-18T02:33 proliferate-ai/proliferate : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2026-12-18T02:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-18T16:25 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-18T16:25 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-19T06:32 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
