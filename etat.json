@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-19T18:32:17.983Z",
+ "bloque_jusqua": "2026-12-20T06:37:56.836Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -721,7 +721,19 @@
   "creativetimofficial/black-dashboard": "cache",
   "databricks/terraform-databricks-examples": "cache",
   "kousen/claude-code-training": "ok",
-  "vllm-project/agentic-api": "ok"
+  "vllm-project/agentic-api": "ok",
+  "niki914/zafiro": "ok",
+  "testdouble/han": "ok",
+  "jdubois/boot-ui": "ok",
+  "kd2org/karadav": "ok",
+  "Matteo842/CrashBandicoot-Launcher": "cache",
+  "lau/tzdata": "ok",
+  "pharmaverse/admiral": "ok",
+  "neo4j/neo4j-spark-connector": "ok",
+  "TheOnlyWayUp/WattpadDownloader": "cache",
+  "OpenFn/lightning": "cache",
+  "bridgecrewio/checkov-action": "cache",
+  "xuranw/MuSiC": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
@@ -782,7 +794,8 @@
   "2026-12-18T02:33 proliferate-ai/proliferate : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2026-12-18T02:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-18T16:25 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-19T06:32 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-19T06:32 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-19T18:37 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
