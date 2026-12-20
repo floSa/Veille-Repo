@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-20T06:37:56.836Z",
+ "bloque_jusqua": "2026-12-21T01:35:49.381Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -733,7 +733,22 @@
   "TheOnlyWayUp/WattpadDownloader": "cache",
   "OpenFn/lightning": "cache",
   "bridgecrewio/checkov-action": "cache",
-  "xuranw/MuSiC": "ok"
+  "xuranw/MuSiC": "ok",
+  "suvojeet-sengupta/SuvMusic": "ok",
+  "hashicorp/terraform-provider-awscc": "ok",
+  "metacpan/metacpan-api": "ok",
+  "Colin-XKL/FeedCraft": "cache",
+  "ozturkkl/framework-control": "ok",
+  "duckdb/duckdb-web": "cache",
+  "cloudposse/terraform-aws-elastic-beanstalk-environment": "cache",
+  "evolution-foundation/evo-crm-community": "cache",
+  "Tymeslot/tymeslot": "cache",
+  "ilianoKokoro/umihi-music": "ok",
+  "aws/sagemaker-spark": "cache",
+  "BlueBrain/nexus": "cache",
+  "ianshulyadav/PixelMusic": "ok",
+  "zqq-699/BlockHelm-Launcher": "ok",
+  "henryzt/Rhythm-Plus-Music-Game": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
@@ -795,7 +810,8 @@
   "2026-12-18T02:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-18T16:25 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-19T06:32 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-19T18:37 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-19T18:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-20T13:35 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
