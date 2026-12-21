@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-21T01:35:49.381Z",
+ "bloque_jusqua": "2026-12-21T14:23:40.821Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -748,7 +748,20 @@
   "BlueBrain/nexus": "cache",
   "ianshulyadav/PixelMusic": "ok",
   "zqq-699/BlockHelm-Launcher": "ok",
-  "henryzt/Rhythm-Plus-Music-Game": "ok"
+  "henryzt/Rhythm-Plus-Music-Game": "ok",
+  "sasa1977/erlangelist": "ok",
+  "appsignal/appsignal-elixir": "cache",
+  "rodrigogs/whats-reader": "ok",
+  "getsentry/sentry-for-ai": "cache",
+  "JAY01-CYBER/M3-Play": "cache",
+  "DataHaskell/dataframe": "cache",
+  "terraform-google-modules/terraform-google-vm": "ok",
+  "misobadev/neostation-frontend": "ok",
+  "patvice/ruby_llm-mcp": "ok",
+  "theepicsaxguy/homelab": "ok",
+  "agnosticeng/agx": "cache",
+  "isxcode/spark-yun": "ok",
+  "kiddos/gemini.nvim": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
@@ -811,7 +824,8 @@
   "2026-12-18T16:25 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-19T06:32 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-19T18:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-20T13:35 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-20T13:35 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-21T02:23 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
