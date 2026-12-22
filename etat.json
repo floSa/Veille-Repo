@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-22T21:13:12.646Z",
+ "bloque_jusqua": "2026-12-23T10:13:01.364Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -790,13 +790,29 @@
   "qingyueyin/Pure-music": "ok",
   "shinyflvre/VRCNext": "ok",
   "nwiizo/nippo": "ok",
-  "OCA/e-commerce": "cache"
+  "OCA/e-commerce": "cache",
+  "privacera/paig": "ok",
+  "jesjos/active_record_upsert": "ok",
+  "michaelherger/Spotty-Plugin": "ok",
+  "zold-io/zold": "ok",
+  "alexeykrol/claude-code-starter": "cache",
+  "isar-community/isar-community": "ok",
+  "alphagov/govuk-infrastructure": "cache",
+  "Automattic/woocommerce-payments": "cache",
+  "ash-project/ash_postgres": "cache",
+  "skills/build-applications-w-copilot-agent-mode": "cache",
+  "ecruells/resident-evil-pc-decomp": "cache",
+  "cloudposse/terraform-aws-ecr": "cache",
+  "phoenixframework/durable_server": "ok",
+  "os-autoinst/os-autoinst": "cache",
+  "laoshuikaixue/VoiceHub": "ok",
+  "rust-lang/simpleinfra": "ok",
+  "duckduckgo/smarter-encryption": "cache"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-19T07:38 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 2022",
   "2026-11-19T18:26 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-20T00:44 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 2003",
   "2026-11-20T11:55 BLOQUÉ (quota atteint) — prochain essai après 60 min",
@@ -855,7 +871,8 @@
   "2026-12-20T13:35 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-21T02:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-21T19:16 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-22T09:13 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-22T09:13 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-22T22:13 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
