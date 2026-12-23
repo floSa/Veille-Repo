@@ -1,0 +1,1 @@
+window.__RECU={"k": "TheBeastLT/torrentio-scraper", "g": "readmes", "t": "# Torrentio\n\n- [torrentio-addon](addon) - the Stremio addon which will query scraped entries and return Stremio stream results.\n\n@@ALT@@\n# Torrentio\n\n- [torrentio-addon](addon) - l'addon Stremio qui interroge les entrées extraites et renvoie des résultats de flux Stremio.\n"};

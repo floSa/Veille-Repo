@@ -1,0 +1,1 @@
+window.__RECU={"k": "karpathy/karpathy.github.io", "g": "readmes", "t": "# My blog\n\nThis is my blog, uses [Jekyll](http://jekyllrb.com/). I was tired of bloated, slow Wordpress that locked up all my content.\n\n"};

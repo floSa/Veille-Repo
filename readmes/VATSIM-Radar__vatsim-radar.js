@@ -1,0 +1,1 @@
+window.__RECU={"k": "VATSIM-Radar/vatsim-radar", "g": "readmes", "t": "# VATSIM Radar\n\nMain website: https://vatsim-radar.com\n\nDocs: https://docs.vatsim-radar.com\n\n@@ALT@@\n# Radar VATSIM\n\nSite web principal : https://vatsim-radar.com\n\nDocumentation : https://docs.vatsim-radar.com\n"};

@@ -1,0 +1,1 @@
+window.__RECU={"k": "bellard/quickjs", "g": "readmes", "t": "The main documentation is in doc/quickjs.pdf or doc/quickjs.html.\n"};
