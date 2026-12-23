@@ -222,6 +222,7 @@
 "wheresryan22/anatomy"
 ],
 "kotlin": [
+"LanRhyme/ReveriePaint",
 "ModinMobileSTS/SlayTheAmethystModded",
 "RetroMusicPlayer/RetroMusicPlayer",
 "SukiSU-Nova/SukiSU-Nova",
@@ -229,6 +230,7 @@
 "anilbeesetti/nextplayer",
 "compose-miuix-ui/miuix",
 "freestylefly/WeChatBridge",
+"fw867/hypercar",
 "guardianproject/orbot-android",
 "impin2rex/Laya",
 "ktorio/ktor",
@@ -411,6 +413,7 @@
 "openfoodfacts/openfoodfacts-explorer"
 ],
 "swift": [
+"Lakr233/vphone-cli",
 "TelegramMessenger/telegram-macos",
 "apple/container",
 "iina/iina",
