@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-23T10:13:01.364Z",
+ "bloque_jusqua": "2026-12-23T22:31:08.220Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -807,13 +807,35 @@
   "os-autoinst/os-autoinst": "cache",
   "laoshuikaixue/VoiceHub": "ok",
   "rust-lang/simpleinfra": "ok",
-  "duckduckgo/smarter-encryption": "cache"
+  "duckduckgo/smarter-encryption": "cache",
+  "kestra-io/docs": "ok",
+  "VirtusLab/besom": "cache",
+  "Arrow-air/project-caribou": "cache",
+  "max-ri/Guidelime": "ok",
+  "oocx/tfplan2md": "ok",
+  "BrainWise-DEV/POSNext": "cache",
+  "RaJiska/terraform-aws-fck-nat": "cache",
+  "dyrkin/luxmed-bot": "cache",
+  "axel10/vynody": "cache",
+  "Kong/kong-pongo": "cache",
+  "mozilla-bteam/bmo": "ok",
+  "cloudposse/terraform-aws-ec2-bastion-server": "cache",
+  "Altinn/altinn-studio": "cache",
+  "cloudposse/terraform-aws-rds": "cache",
+  "cloudposse/terraform-aws-rds-cluster": "cache",
+  "GoogleCloudPlatform/terraform-genai-doc-summarization": "cache",
+  "stan-dev/cmdstanr": "ok",
+  "polarsquad/krops": "ok",
+  "bitwarden/ai-plugins": "ok",
+  "Achuan-2/siyuan-plugin-copilot": "cache",
+  "deividcomsono/Obsidian": "cache",
+  "SciSharp/BotSharp-UI": "cache",
+  "new-frontiers-14/frontier-station-14": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-19T18:26 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-20T00:44 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 2003",
   "2026-11-20T11:55 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-20T20:36 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1986",
@@ -872,7 +894,8 @@
   "2026-12-21T02:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-21T19:16 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-22T09:13 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-22T22:13 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-22T22:13 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-23T10:31 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
