@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-24T11:17:50.459Z",
+ "bloque_jusqua": "2026-12-24T23:45:02.228Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -844,13 +844,31 @@
   "TomWhitwell/Workshop_Computer": "cache",
   "open-telemetry/opentelemetry-ruby-contrib": "ok",
   "vehicle-lang/vehicle": "ok",
-  "Pokled/nodyx": "cache"
+  "Pokled/nodyx": "cache",
+  "harbor-framework/terminal-bench-2-1": "ok",
+  "Aryan-0001/Jarvis-AI": "cache",
+  "Azure/azure-sdk-tools": "cache",
+  "FaserF/hassio-addons": "cache",
+  "cobusgreyling/grok-bot-templates": "cache",
+  "ClickHouse/pg_stat_ch": "cache",
+  "microsoft/copilot-for-eclipse": "cache",
+  "ItzSkyeYT/InterTune": "cache",
+  "cloudposse/terraform-datadog-platform": "cache",
+  "nebius/nebius-solutions-library": "ok",
+  "heartcombo/devise-encryptable": "ok",
+  "rudi-q/glucose_media_player": "ok",
+  "cloudposse/terraform-aws-backup": "cache",
+  "terraform-google-modules/terraform-google-pubsub": "ok",
+  "zimmertr/Kubernetes-Manifests": "ok",
+  "jszmajda/lid": "ok",
+  "geode-sdk/android-launcher": "cache",
+  "aws-ia/terraform-aws-vpc": "cache",
+  "stan-dev/projpred": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-20T11:55 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-20T20:36 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1986",
   "2026-11-21T02:29 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-21T11:21 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1975",
@@ -909,7 +927,8 @@
   "2026-12-22T09:13 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-22T22:13 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-23T10:31 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-23T23:17 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-23T23:17 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-24T11:45 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
