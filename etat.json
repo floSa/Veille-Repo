@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-25T18:30:46.445Z",
+ "bloque_jusqua": "2026-12-26T08:42:24.085Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -875,13 +875,23 @@
   "microsoft/edge-ai": "ok",
   "akka/akka-projection": "cache",
   "juliansteenbakker/community_charts": "ok",
-  "pulumi/pulumi-hcloud": "ok"
+  "pulumi/pulumi-hcloud": "ok",
+  "lgallard/terraform-aws-cognito-user-pool": "ok",
+  "haunt-roll-fail/haunt-roll-fail": "ok",
+  "terraform-google-modules/terraform-google-org-policy": "ok",
+  "hackclub/stardance": "ok",
+  "vinceAmstoutz/symfony-security-auditor": "ok",
+  "cloudposse/terraform-aws-cloudfront-cdn": "cache",
+  "nhost/nhost-dart": "ok",
+  "terraform-google-modules/terraform-google-cloud-nat": "ok",
+  "PrismLauncher/prismlauncher.org": "cache",
+  "PX4/PX4-containers": "ok",
+  "cloudposse/terraform-aws-sso": "cache"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-21T02:29 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-21T11:21 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1975",
   "2026-11-21T19:28 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-22T01:25 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1958",
@@ -940,7 +950,8 @@
   "2026-12-23T10:31 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-23T23:17 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-24T11:45 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-25T06:30 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-25T06:30 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-25T20:42 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
