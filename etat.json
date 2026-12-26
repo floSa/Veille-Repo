@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-26T08:42:24.085Z",
+ "bloque_jusqua": "2026-12-27T03:01:51.387Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -886,13 +886,40 @@
   "terraform-google-modules/terraform-google-cloud-nat": "ok",
   "PrismLauncher/prismlauncher.org": "cache",
   "PX4/PX4-containers": "ok",
-  "cloudposse/terraform-aws-sso": "cache"
+  "cloudposse/terraform-aws-sso": "cache",
+  "rusty-key/spoken-wow": "ok",
+  "smartrent/grizzly": "ok",
+  "pinin4fjords/shinyngs": "ok",
+  "GrapheneOS/SpeechServices": "cache",
+  "JJGadgets/Biohazard": "cache",
+  "dell/csm": "cache",
+  "databricks/spark-tfocs": "cache",
+  "elastic/elasticsearch-perl": "cache",
+  "gnuboard/g7": "ok",
+  "Workiva/opentelemetry-dart": "cache",
+  "hackclub/auth": "ok",
+  "cloudposse/terraform-yaml-config": "cache",
+  "coder/registry": "cache",
+  "ministryofjustice/aws-root-account": "ok",
+  "LinkedInLearning/advanced-terraform-3099246": "cache",
+  "knowald/ha-fusion": "ok",
+  "DROOdotFOO/raxol": "cache",
+  "Obsidian-TTRPG-Community/Pathfinder-2E-SRD-Markdown": "ok",
+  "hashicorp/terraform-cidr-subnets": "ok",
+  "ShubhangiRoy12/MooVit": "ok",
+  "dart-lang/dart-docker": "cache",
+  "USEPA/EPATADA": "cache",
+  "NVIDIA/spark-rapids-tools": "cache",
+  "cloudposse/terraform-aws-cloudwatch-logs": "cache",
+  "chanzuckerberg/cztack": "cache",
+  "cloudposse/terraform-aws-documentdb-cluster": "cache",
+  "cloud-gov/terraform-provision": "cache",
+  "bilalnaseer/wsp-wordpress-mcp": "cache"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-21T11:21 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1975",
   "2026-11-21T19:28 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-22T01:25 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1958",
   "2026-11-22T11:40 BLOQUÉ (quota atteint) — prochain essai après 60 min",
@@ -951,7 +978,8 @@
   "2026-12-23T23:17 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-24T11:45 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-25T06:30 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-25T20:42 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-25T20:42 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-26T15:01 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
