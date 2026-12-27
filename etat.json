@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-27T18:03:59.576Z",
+ "bloque_jusqua": "2026-12-28T06:59:47.627Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -926,13 +926,37 @@
   "lambdaworks/zio-elasticsearch": "ok",
   "Eslamasabry/opencode-mobile-next": "cache",
   "ocsf/ocsf-server": "ok",
-  "lgallard/terraform-aws-secrets-manager": "ok"
+  "lgallard/terraform-aws-secrets-manager": "ok",
+  "janavipandole/Cara": "ok",
+  "h3mmy/bloopySphere": "ok",
+  "buildkite/docs": "cache",
+  "khromov/nook": "ok",
+  "databricks/databricks-sdk-java": "cache",
+  "yapms/yapms": "ok",
+  "GaloisInc/parameterized-utils": "cache",
+  "cloudposse/terraform-aws-cloudtrail-s3-bucket": "cache",
+  "ExHammer/hammer-backend-redis": "cache",
+  "GoogleCloudPlatform/terraform-google-cloud-armor": "cache",
+  "Gilead-BioStats/gsm": "cache",
+  "itallstartedwithaidea/advertising-hub": "ok",
+  "siderolabs/pkgs": "ok",
+  "uengine-oss/kubeez": "ok",
+  "GoogleCloudPlatform/terraform-google-secret-manager": "cache",
+  "IntersectMBO/lsm-tree": "cache",
+  "cloudposse/terraform-aws-ses": "cache",
+  "cloudfoundry/bosh-linux-stemcell-builder": "cache",
+  "cloudposse/terraform-aws-sns-topic": "cache",
+  "agentjido/jido_run": "cache",
+  "cloudposse/terraform-aws-waf": "cache",
+  "Azure/terraform-azurerm-avm-res-keyvault-vault": "cache",
+  "carpentries/sandpaper": "cache",
+  "alibabacloud-automation/terraform-alicloud-ecs-instance": "cache",
+  "hyeonsangjeon/Repolis": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-22T01:25 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1958",
   "2026-11-22T11:40 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-22T19:49 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1947",
   "2026-11-23T01:51 BLOQUÉ (quota atteint) — prochain essai après 60 min",
@@ -991,7 +1015,8 @@
   "2026-12-25T06:30 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-25T20:42 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-26T15:01 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-27T06:03 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-27T06:03 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-27T18:59 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
