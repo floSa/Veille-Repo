@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-27T03:01:51.387Z",
+ "bloque_jusqua": "2026-12-27T18:03:59.576Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -914,13 +914,24 @@
   "chanzuckerberg/cztack": "cache",
   "cloudposse/terraform-aws-documentdb-cluster": "cache",
   "cloud-gov/terraform-provision": "cache",
-  "bilalnaseer/wsp-wordpress-mcp": "cache"
+  "bilalnaseer/wsp-wordpress-mcp": "cache",
+  "perl5-dbi/DBD-mysql": "ok",
+  "UrbanOS-Public/smartcitiesdata": "cache",
+  "terraform-google-modules/terraform-google-folders": "ok",
+  "tweag/tricorder": "ok",
+  "bwhtech/commera": "cache",
+  "Azure-Samples/laravel-tasks": "cache",
+  "terraform-google-modules/terraform-google-cloud-router": "ok",
+  "ministryofjustice/cloud-platform-infrastructure": "ok",
+  "lambdaworks/zio-elasticsearch": "ok",
+  "Eslamasabry/opencode-mobile-next": "cache",
+  "ocsf/ocsf-server": "ok",
+  "lgallard/terraform-aws-secrets-manager": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-21T19:28 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-22T01:25 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1958",
   "2026-11-22T11:40 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-22T19:49 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1947",
@@ -979,7 +990,8 @@
   "2026-12-24T11:45 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-25T06:30 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-25T20:42 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-26T15:01 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-26T15:01 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-27T06:03 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
