@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-28T23:56:21.269Z",
+ "bloque_jusqua": "2026-12-29T16:45:18.098Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -967,13 +967,28 @@
   "pulumi/pulumi-postgresql": "ok",
   "Azure/terraform-azurerm-avm-res-compute-virtualmachine": "cache",
   "Merovius/shellex": "cache",
-  "databrickslabs/delta-oms": "cache"
+  "databrickslabs/delta-oms": "cache",
+  "zetaris/lightning-catalog": "ok",
+  "opensearch-project/opensearch-spark": "ok",
+  "cloudposse/terraform-aws-security-group": "cache",
+  "launchdarkly/erlang-server-sdk": "ok",
+  "cardano-foundation/catalyst-voices": "cache",
+  "brgkdm/DayZen-good-first-issue": "cache",
+  "dfds/infrastructure-modules": "cache",
+  "binbashar/le-tf-infra-aws": "cache",
+  "trento-project/web": "ok",
+  "paidy/interview": "ok",
+  "ie3-institute/simona": "ok",
+  "hashicorp/terraform-docs-common": "ok",
+  "chatwork/dockerfiles": "cache",
+  "MercuryTechnologies/ghc-specter": "cache",
+  "hmcts/cnp-flux-config": "ok",
+  "NVIDIA/nephele": "cache"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-22T19:49 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1947",
   "2026-11-23T01:51 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-23T13:06 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1935",
   "2026-11-23T22:42 BLOQUÉ (quota atteint) — prochain essai après 60 min",
@@ -1032,7 +1047,8 @@
   "2026-12-26T15:01 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-27T06:03 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-27T18:59 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-28T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-28T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-29T04:45 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
