@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-29T16:45:18.098Z",
+ "bloque_jusqua": "2026-12-30T09:23:22.639Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -983,13 +983,36 @@
   "chatwork/dockerfiles": "cache",
   "MercuryTechnologies/ghc-specter": "cache",
   "hmcts/cnp-flux-config": "ok",
-  "NVIDIA/nephele": "cache"
+  "NVIDIA/nephele": "cache",
+  "slntopp/nocloud": "ok",
+  "AbsaOSS/pramen": "cache",
+  "femiwiki/docker-mediawiki": "cache",
+  "IBM/ibm-spectrum-scale-cloud-install": "cache",
+  "Azure/terraform-azurerm-avm-res-network-privatednszone": "cache",
+  "LMS-Community/lms-community.github.io": "cache",
+  "hashicorp/syntax": "ok",
+  "sul-dlss/argo": "ok",
+  "cloudposse/terraform-aws-eks-iam-role": "cache",
+  "jsmestad/minga": "ok",
+  "NVIDIA/ngc-container-environment-modules": "cache",
+  "meshery-extensions/meshery-academy": "ok",
+  "GoogleCloudPlatform/terraform-google-alloy-db": "cache",
+  "melodic-software/claude-code-plugins": "ok",
+  "SAP-samples/automation-pilot-examples": "cache",
+  "Energy-Sparks/energy-sparks": "cache",
+  "DataDog/datadog-ci-rb": "cache",
+  "aeternity/ae_mdw": "cache",
+  "DFE-Digital/teaching-vacancies": "cache",
+  "acteng/atip": "cache",
+  "cloudposse/terraform-aws-ecs-cluster": "cache",
+  "hashicorp-education/learn-terraform-aft-account-request": "ok",
+  "Azure/terraform-azurerm-avm-ptn-alz-management": "cache",
+  "snowflakedb/snowpark-java-scala": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-23T01:51 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-23T13:06 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1935",
   "2026-11-23T22:42 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-24T07:06 BLOQUÉ (quota atteint) — prochain essai après 120 min",
@@ -1048,7 +1071,8 @@
   "2026-12-27T06:03 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-27T18:59 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-28T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-29T04:45 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-29T04:45 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-29T21:23 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
