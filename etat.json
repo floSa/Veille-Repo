@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-30T09:23:22.639Z",
+ "bloque_jusqua": "2026-12-30T21:36:30.281Z",
  "palier_min": 720,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -1007,13 +1007,26 @@
   "cloudposse/terraform-aws-ecs-cluster": "cache",
   "hashicorp-education/learn-terraform-aft-account-request": "ok",
   "Azure/terraform-azurerm-avm-ptn-alz-management": "cache",
-  "snowflakedb/snowpark-java-scala": "ok"
+  "snowflakedb/snowpark-java-scala": "ok",
+  "suzuki-shunsuke/tfaction-example": "ok",
+  "hashicorp/terraform-aws-hashicorp-vault-eks-addon": "ok",
+  "Questie/QuestieDB": "ok",
+  "denesdata/roem": "cache",
+  "Azure/terraform-azurerm-avm-res-containerregistry-registry": "cache",
+  "talk2MeGooseman/stream_closed_captioner_phoenix": "ok",
+  "cognitedata/cdp-spark-datasource": "ok",
+  "spiffe/spire-api-sdk": "ok",
+  "cloudposse/terraform-aws-iam-policy": "cache",
+  "andreasronge/ptc_runner": "cache",
+  "bcgov/rems": "cache",
+  "wandb/terraform-aws-wandb": "ok",
+  "OpsiMate/documentation": "cache",
+  "project-violet/violet": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3
  },
  "journal": [
-  "2026-11-23T13:06 lot terminé : 1 générés, 0 déjà en cache, 0 échecs (sonde de reprise) ; reste 1935",
   "2026-11-23T22:42 BLOQUÉ (quota atteint) — prochain essai après 60 min",
   "2026-11-24T07:06 BLOQUÉ (quota atteint) — prochain essai après 120 min",
   "2026-11-24T19:02 BLOQUÉ (quota atteint) — prochain essai après 240 min",
@@ -1072,7 +1085,8 @@
   "2026-12-27T18:59 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-28T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-29T04:45 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-29T21:23 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-29T21:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-30T09:36 BLOQUÉ (quota atteint) — prochain essai après 720 min"
  ],
  "attente": 0
 }
