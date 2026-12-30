@@ -1,6 +1,6 @@
 {
- "bloque_jusqua": "2026-12-30T21:36:30.281Z",
- "palier_min": 720,
+ "bloque_jusqua": "2026-12-31T00:56:42.194Z",
+ "palier_min": 60,
  "faits": {
   "moltbot/moltbot": "ok",
   "punkpeye/awesome-mcp-servers": "refus",
@@ -1024,13 +1024,12 @@
   "project-violet/violet": "ok"
  },
  "essais": {
-  "proliferate-ai/proliferate": 3
+  "proliferate-ai/proliferate": 3,
+  "yeongpin/cursor-free-vip": 1,
+  "iad1tya/Echo-Music": 1,
+  "databricks/spark-perf": 1
  },
  "journal": [
-  "2026-11-23T22:42 BLOQUÉ (quota atteint) — prochain essai après 60 min",
-  "2026-11-24T07:06 BLOQUÉ (quota atteint) — prochain essai après 120 min",
-  "2026-11-24T19:02 BLOQUÉ (quota atteint) — prochain essai après 240 min",
-  "2026-11-25T03:07 BLOQUÉ (quota atteint) — prochain essai après 480 min",
   "2026-11-25T13:15 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-26T05:14 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-11-27T00:43 BLOQUÉ (quota atteint) — prochain essai après 720 min",
@@ -1086,7 +1085,11 @@
   "2026-12-28T11:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-29T04:45 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-29T21:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-30T09:36 BLOQUÉ (quota atteint) — prochain essai après 720 min"
+  "2026-12-30T09:36 BLOQUÉ (quota atteint) — prochain essai après 720 min",
+  "2026-12-30T23:50 yeongpin/cursor-free-vip : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-30T23:53 iad1tya/Echo-Music : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-30T23:56 databricks/spark-perf : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-30T23:56 BLOQUÉ (trois échecs de suite) — prochain essai après 60 min"
  ],
  "attente": 0
 }
