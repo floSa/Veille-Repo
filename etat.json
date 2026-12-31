@@ -1,5 +1,5 @@
 {
- "bloque_jusqua": "2026-12-31T16:38:17.707Z",
+ "bloque_jusqua": "2026-12-31T23:07:35.464Z",
  "palier_min": 60,
  "faits": {
   "moltbot/moltbot": "ok",
@@ -1027,13 +1027,12 @@
   "proliferate-ai/proliferate": 3,
   "yeongpin/cursor-free-vip": 3,
   "iad1tya/Echo-Music": 3,
-  "databricks/spark-perf": 3
+  "databricks/spark-perf": 3,
+  "databricks/spark-sql-perf": 1,
+  "databricks/spark-corenlp": 1,
+  "cloudwalk/hermes-mcp": 1
  },
  "journal": [
-  "2026-12-01T02:40 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-01T21:37 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-02T17:39 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-03T19:44 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-04T10:24 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-05T01:57 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-05T19:26 BLOQUÉ (quota atteint) — prochain essai après 720 min",
@@ -1089,7 +1088,11 @@
   "2026-12-31T15:32 yeongpin/cursor-free-vip : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2026-12-31T15:35 iad1tya/Echo-Music : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2026-12-31T15:38 databricks/spark-perf : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
-  "2026-12-31T15:38 BLOQUÉ (trois échecs de suite) — prochain essai après 60 min"
+  "2026-12-31T15:38 BLOQUÉ (trois échecs de suite) — prochain essai après 60 min",
+  "2026-12-31T22:01 databricks/spark-sql-perf : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-31T22:04 databricks/spark-corenlp : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-31T22:07 cloudwalk/hermes-mcp : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2026-12-31T22:07 BLOQUÉ (trois échecs de suite) — prochain essai après 60 min"
  ],
  "attente": 0
 }
