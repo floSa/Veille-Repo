@@ -1,0 +1,1 @@
+window.__RECU={"k": "rouge-ruby/rouge", "g": "readmes", "t": "# Rouge\n\n## THIS PROJECT HAS MOVED\n\nRouge is now hosted on Codeberg: https://codeberg.org/rouge-ruby/rouge.\n\nPlease open issues / pull requests there. Thank you!\n"};

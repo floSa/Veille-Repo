@@ -1,0 +1,1 @@
+window.__RECU={"k": "pmndrs/react-three-rapier", "g": "readmes", "t": "packages/react-three-rapier/readme.md"};
