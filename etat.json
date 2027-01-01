@@ -1,6 +1,6 @@
 {
- "bloque_jusqua": "2027-01-01T12:37:01.284Z",
- "palier_min": 60,
+ "bloque_jusqua": "2027-01-01T22:13:54.982Z",
+ "palier_min": 120,
  "faits": {
   "moltbot/moltbot": "ok",
   "punkpeye/awesome-mcp-servers": "refus",
@@ -1021,7 +1021,38 @@
   "bcgov/rems": "cache",
   "wandb/terraform-aws-wandb": "ok",
   "OpsiMate/documentation": "cache",
-  "project-violet/violet": "ok"
+  "project-violet/violet": "ok",
+  "FuelLabs/sway": "cache",
+  "rust-unofficial/awesome-rust": "cache",
+  "ReactiveX/RxJava": "cache",
+  "jestjs/jest": "cache",
+  "babel/babel": "cache",
+  "zsh-users/zsh-autosuggestions": "cache",
+  "Lissy93/web-check": "cache",
+  "yewstack/yew": "cache",
+  "dandavison/delta": "cache",
+  "alibaba/p3c": "cache",
+  "mbadolato/iTerm2-Color-Schemes": "cache",
+  "marticliment/UniGetUI": "ok",
+  "zsh-users/zsh-syntax-highlighting": "cache",
+  "HeroTransitions/Hero": "cache",
+  "rust-lang/mdBook": "ok",
+  "gleam-lang/gleam": "cache",
+  "lewagon/dotfiles": "ok",
+  "oracle/graal": "ok",
+  "adobe-fonts/source-code-pro": "cache",
+  "apollographql/apollo-client": "cache",
+  "TGSAN/CMWTAT_Digital_Edition": "cache",
+  "dhg/Skeleton": "cache",
+  "facebook/yoga": "ok",
+  "rust-lang/book": "cache",
+  "twitter/twemoji": "ok",
+  "nikic/PHP-Parser": "ok",
+  "tindy2013/subconverter": "ok",
+  "Konloch/bytecode-viewer": "cache",
+  "CodeByZach/pace": "cache",
+  "consolelabs/hidden": "cache",
+  "cachethq/cachet": "cache"
  },
  "essais": {
   "proliferate-ai/proliferate": 3,
@@ -1030,12 +1061,11 @@
   "databricks/spark-perf": 3,
   "databricks/spark-sql-perf": 3,
   "databricks/spark-corenlp": 3,
-  "cloudwalk/hermes-mcp": 3
+  "cloudwalk/hermes-mcp": 3,
+  "blinkbitcoin/charts": 1,
+  "EchoMusicApp/Echo-Music-Desktop": 1
  },
  "journal": [
-  "2026-12-10T04:22 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-10T19:58 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-11T10:27 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-12T04:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-12T19:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-13T08:47 BLOQUÉ (quota atteint) — prochain essai après 720 min",
@@ -1092,7 +1122,10 @@
   "2027-01-01T11:30 databricks/spark-sql-perf : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2027-01-01T11:33 databricks/spark-corenlp : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2027-01-01T11:37 cloudwalk/hermes-mcp : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
-  "2027-01-01T11:37 BLOQUÉ (trois échecs de suite) — prochain essai après 60 min"
+  "2027-01-01T11:37 BLOQUÉ (trois échecs de suite) — prochain essai après 60 min",
+  "2027-01-01T20:08 blinkbitcoin/charts : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2027-01-01T20:11 EchoMusicApp/Echo-Music-Desktop : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2027-01-01T20:13 BLOQUÉ (quota atteint) — prochain essai après 120 min"
  ],
  "attente": 0
 }
