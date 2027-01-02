@@ -1,6 +1,6 @@
 {
- "bloque_jusqua": "2027-01-01T22:13:54.982Z",
- "palier_min": 120,
+ "bloque_jusqua": "2027-01-02T05:27:28.026Z",
+ "palier_min": 240,
  "faits": {
   "moltbot/moltbot": "ok",
   "punkpeye/awesome-mcp-servers": "refus",
@@ -1052,7 +1052,20 @@
   "Konloch/bytecode-viewer": "cache",
   "CodeByZach/pace": "cache",
   "consolelabs/hidden": "cache",
-  "cachethq/cachet": "cache"
+  "cachethq/cachet": "cache",
+  "tmux-plugins/tpm": "ok",
+  "barryvdh/laravel-ide-helper": "cache",
+  "atelier-anchor/smiley-sans": "cache",
+  "mobile-shell/mosh": "ok",
+  "mame/quine-relay": "ok",
+  "gollum/gollum": "ok",
+  "tmuxinator/tmuxinator": "cache",
+  "mmistakes/minimal-mistakes": "cache",
+  "vlucas/phpdotenv": "ok",
+  "filp/whoops": "cache",
+  "h4cc/awesome-elixir": "ok",
+  "tmux-plugins/tmux-resurrect": "ok",
+  "microsoft/language-server-protocol": "ok"
  },
  "essais": {
   "proliferate-ai/proliferate": 3,
@@ -1062,13 +1075,10 @@
   "databricks/spark-sql-perf": 3,
   "databricks/spark-corenlp": 3,
   "cloudwalk/hermes-mcp": 3,
-  "blinkbitcoin/charts": 1,
-  "EchoMusicApp/Echo-Music-Desktop": 1
+  "blinkbitcoin/charts": 2,
+  "EchoMusicApp/Echo-Music-Desktop": 2
  },
  "journal": [
-  "2026-12-12T04:23 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-12T19:56 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-13T08:47 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-14T01:09 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-14T15:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-15T12:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
@@ -1125,7 +1135,10 @@
   "2027-01-01T11:37 BLOQUÉ (trois échecs de suite) — prochain essai après 60 min",
   "2027-01-01T20:08 blinkbitcoin/charts : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2027-01-01T20:11 EchoMusicApp/Echo-Music-Desktop : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
-  "2027-01-01T20:13 BLOQUÉ (quota atteint) — prochain essai après 120 min"
+  "2027-01-01T20:13 BLOQUÉ (quota atteint) — prochain essai après 120 min",
+  "2027-01-02T01:22 blinkbitcoin/charts : timeout (essai 2) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2027-01-02T01:25 EchoMusicApp/Echo-Music-Desktop : timeout (essai 2) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2027-01-02T01:27 BLOQUÉ (quota atteint) — prochain essai après 240 min"
  ],
  "attente": 0
 }
