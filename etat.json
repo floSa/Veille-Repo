@@ -1,6 +1,6 @@
 {
- "bloque_jusqua": "2027-01-02T05:27:28.026Z",
- "palier_min": 240,
+ "bloque_jusqua": "2027-01-02T16:01:41.600Z",
+ "palier_min": 480,
  "faits": {
   "moltbot/moltbot": "ok",
   "punkpeye/awesome-mcp-servers": "refus",
@@ -1065,7 +1065,26 @@
   "filp/whoops": "cache",
   "h4cc/awesome-elixir": "ok",
   "tmux-plugins/tmux-resurrect": "ok",
-  "microsoft/language-server-protocol": "ok"
+  "microsoft/language-server-protocol": "ok",
+  "wmjordan/PDFPatcher": "ok",
+  "FelixKratz/SketchyBar": "cache",
+  "lipis/flag-icons": "cache",
+  "lucasg/Dependencies": "cache",
+  "libvips/libvips": "cache",
+  "egulias/EmailValidator": "cache",
+  "dotnet/BenchmarkDotNet": "cache",
+  "nitrojs/nitro": "ok",
+  "tui-cs/Terminal.Gui": "ok",
+  "lukilabs/beautiful-mermaid": "ok",
+  "xzhih/one-key-hidpi": "ok",
+  "leandromoreira/ffmpeg-libav-tutorial": "ok",
+  "alchaincyf/zhangxuefeng-skill": "cache",
+  "krzyzanowskim/CryptoSwift": "ok",
+  "studyzy/imewlconverter": "ok",
+  "awsdocs/aws-doc-sdk-examples": "cache",
+  "JetBrains/ideavim": "cache",
+  "dicebear/dicebear": "cache",
+  "ValveSoftware/GameNetworkingSockets": "cache"
  },
  "essais": {
   "proliferate-ai/proliferate": 3,
@@ -1075,13 +1094,10 @@
   "databricks/spark-sql-perf": 3,
   "databricks/spark-corenlp": 3,
   "cloudwalk/hermes-mcp": 3,
-  "blinkbitcoin/charts": 2,
-  "EchoMusicApp/Echo-Music-Desktop": 2
+  "blinkbitcoin/charts": 3,
+  "EchoMusicApp/Echo-Music-Desktop": 3
  },
  "journal": [
-  "2026-12-14T01:09 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-14T15:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
-  "2026-12-15T12:53 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-16T06:42 BLOQUÉ (quota atteint) — prochain essai après 720 min",
   "2026-12-17T00:24 proliferate-ai/proliferate : timeout (essai 1) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2026-12-17T00:26 BLOQUÉ (quota atteint) — prochain essai après 720 min",
@@ -1138,7 +1154,10 @@
   "2027-01-01T20:13 BLOQUÉ (quota atteint) — prochain essai après 120 min",
   "2027-01-02T01:22 blinkbitcoin/charts : timeout (essai 2) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
   "2027-01-02T01:25 EchoMusicApp/Echo-Music-Desktop : timeout (essai 2) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
-  "2027-01-02T01:27 BLOQUÉ (quota atteint) — prochain essai après 240 min"
+  "2027-01-02T01:27 BLOQUÉ (quota atteint) — prochain essai après 240 min",
+  "2027-01-02T07:56 blinkbitcoin/charts : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2027-01-02T07:59 EchoMusicApp/Echo-Music-Desktop : timeout (essai 3) ider receives repo content. Privacy TECHNICAL DETAILS Made by Ahmed Khaleel Advertise here → About Support Privacy Terms",
+  "2027-01-02T08:01 BLOQUÉ (quota atteint) — prochain essai après 480 min"
  ],
  "attente": 0
 }
